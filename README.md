@@ -7,6 +7,10 @@ uv sync
 
 Use uv venv as notebook interpreter.
 
+## Data
+
+Download from roboflow as zip in COCO format.
+
 # Train
 
 Used roboflow training data by using each annotated bounded box symbol as a training item. Trained via supervised fine tuning and 20 epochs. Two-stage training, one for simclr contrastive loss and one for classification head.
